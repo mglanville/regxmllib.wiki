@@ -1,4 +1,4 @@
-To build `regxmllib.jar`:
+To build `regxmllib.jar` (on Ubuntu 14.04.2 LTS):
 
 ```
 sudo apt-get update
